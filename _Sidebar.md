@@ -23,6 +23,7 @@
 - [19. Wenn etwas nicht klappt](de-19-probleme)
 - [20. Wörter in der App, erklärt](de-20-woerter)
 - [21. Geplante Zahlungen](de-21-geplante-zahlungen)
+- [22. Was als Nächstes kommt](de-22-fahrplan)
 - [Warum Ihre Daten sicher sind](de-warum-ihre-daten-sicher-sind)
 
 **[Handbook (English)](Handbook)**

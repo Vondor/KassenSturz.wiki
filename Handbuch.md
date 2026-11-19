@@ -44,6 +44,10 @@ Dieses Handbuch gibt es auch [auf Englisch](Handbook).
 
 21. [Geplante Zahlungen](de-21-geplante-zahlungen)
 
+**Ausblick**
+
+22. [Was als Nächstes kommt](de-22-fahrplan)
+
 Das ältere, kürzere [Benutzerhandbuch](https://github.com/Vondor/KassenSturz/blob/main/docs/user/USER_GUIDE.de.md) wird von diesem Handbuch abgelöst und bleibt nur als Kurzfassung stehen.
 
 In einfachen Worten, auf einer Seite: [Warum Ihre Daten sicher sind](de-warum-ihre-daten-sicher-sind).
