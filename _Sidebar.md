@@ -50,3 +50,8 @@
 - [20. Words in the app, explained](en-20-words)
 - [21. Planned payments](en-21-planned-payments)
 - [Why your data is safe](en-why-your-data-is-safe)
+
+**[For maintainers](Maintainer)**
+
+- [Tagging and publishing a release](maintainer-01-releasing)
+- [Why Windows and macOS take extra work](maintainer-02-platforms)
