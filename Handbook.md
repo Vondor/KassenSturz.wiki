@@ -44,6 +44,18 @@ There is also a [German version of this handbook](Handbuch).
 
 21. [Planned payments](en-21-planned-payments)
 
+**Looking ahead**
+
+22. [What comes next](en-22-roadmap)
+
+**Extending KassenSturz**
+
+23. [Plugins](en-23-plugins)
+
+**Optional**
+
+- [Using an AI with KassenSturz](en-ai), step by step, for people who have never set one up
+
 In plain words, on one page: [Why your data is safe](en-why-your-data-is-safe).
 
 How safe your data is with KassenSturz, what we attacked and what we fixed is on the page [How safe is KassenSturz?](https://github.com/Vondor/KassenSturz/blob/main/docs/SECURITY_OVERVIEW.en.md)

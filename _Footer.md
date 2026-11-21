@@ -1,1 +1,1 @@
-Kopie von / copy of [`docs/user`](https://github.com/Vondor/KassenSturz/blob/main/docs/user), [`docs/maintainer`](https://github.com/Vondor/KassenSturz/blob/main/docs/maintainer). Bitte im Repository ändern, nicht hier. / Please change it in the repository, not here.
+Copy of / Kopie von [`docs/user`](https://github.com/Vondor/KassenSturz/blob/main/docs/user), [`docs/maintainer`](https://github.com/Vondor/KassenSturz/blob/main/docs/maintainer). Please change it in the repository, not here. / Bitte im Repository ändern, nicht hier.

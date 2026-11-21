@@ -1,5 +1,33 @@
 **[Home](Home)**
 
+**[Handbook (English)](Handbook)**
+
+- [1. What KassenSturz is, in two minutes](en-01-what-is-kassensturz)
+- [2. Install and update](en-02-install)
+- [3. The first start](en-03-first-start)
+- [4. The overview and your dashboards](en-04-overview)
+- [5. Accounts](en-05-accounts)
+- [6. Categories and category groups](en-06-categories)
+- [7. Entering, changing and breaking down transactions](en-07-transactions)
+- [8. Moving money between your own accounts](en-08-transfers)
+- [9. Undo, redo and the history](en-09-undo)
+- [10. Reading in a bank statement](en-10-import)
+- [11. Connecting to your bank](en-11-bank)
+- [12. Rules: the app sorts for you](en-12-rules)
+- [13. Budgets](en-13-budgets)
+- [14. Statistics and charts](en-14-statistics)
+- [15. Formulas and patterns](en-15-formulas)
+- [16. Reports from KMyMoney](en-16-kmymoney-reports)
+- [17. Saving a copy and exporting](en-17-copy-export)
+- [18. Settings](en-18-settings)
+- [19. When something goes wrong](en-19-problems)
+- [20. Words in the app, explained](en-20-words)
+- [21. Planned payments](en-21-planned-payments)
+- [22. What comes next](en-22-roadmap)
+- [23. Plugins](en-23-plugins)
+- [Using an AI with KassenSturz](en-ai)
+- [Why your data is safe](en-why-your-data-is-safe)
+
 **[Handbuch (Deutsch)](Handbuch)**
 
 - [1. Was KassenSturz ist, in zwei Minuten](de-01-was-ist-kassensturz)
@@ -24,32 +52,9 @@
 - [20. Wörter in der App, erklärt](de-20-woerter)
 - [21. Geplante Zahlungen](de-21-geplante-zahlungen)
 - [22. Was als Nächstes kommt](de-22-fahrplan)
+- [23. Plugins](de-23-plugins)
+- [Eine KI mit KassenSturz benutzen](de-ki)
 - [Warum Ihre Daten sicher sind](de-warum-ihre-daten-sicher-sind)
-
-**[Handbook (English)](Handbook)**
-
-- [1. What KassenSturz is, in two minutes](en-01-what-is-kassensturz)
-- [2. Install and update](en-02-install)
-- [3. The first start](en-03-first-start)
-- [4. The overview and your dashboards](en-04-overview)
-- [5. Accounts](en-05-accounts)
-- [6. Categories and category groups](en-06-categories)
-- [7. Entering, changing and breaking down transactions](en-07-transactions)
-- [8. Moving money between your own accounts](en-08-transfers)
-- [9. Undo, redo and the history](en-09-undo)
-- [10. Reading in a bank statement](en-10-import)
-- [11. Connecting to your bank](en-11-bank)
-- [12. Rules: the app sorts for you](en-12-rules)
-- [13. Budgets](en-13-budgets)
-- [14. Statistics and charts](en-14-statistics)
-- [15. Formulas and patterns](en-15-formulas)
-- [16. Reports from KMyMoney](en-16-kmymoney-reports)
-- [17. Saving a copy and exporting](en-17-copy-export)
-- [18. Settings](en-18-settings)
-- [19. When something goes wrong](en-19-problems)
-- [20. Words in the app, explained](en-20-words)
-- [21. Planned payments](en-21-planned-payments)
-- [Why your data is safe](en-why-your-data-is-safe)
 
 **[For maintainers](Maintainer)**
 

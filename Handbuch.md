@@ -48,7 +48,13 @@ Dieses Handbuch gibt es auch [auf Englisch](Handbook).
 
 22. [Was als Nächstes kommt](de-22-fahrplan)
 
-Das ältere, kürzere [Benutzerhandbuch](https://github.com/Vondor/KassenSturz/blob/main/docs/user/USER_GUIDE.de.md) wird von diesem Handbuch abgelöst und bleibt nur als Kurzfassung stehen.
+**Erweitern**
+
+23. [Plugins](de-23-plugins)
+
+**Freiwillig**
+
+- [Eine KI mit KassenSturz benutzen](de-ki), Schritt für Schritt, für alle, die noch nie eine eingerichtet haben
 
 In einfachen Worten, auf einer Seite: [Warum Ihre Daten sicher sind](de-warum-ihre-daten-sicher-sind).
 
