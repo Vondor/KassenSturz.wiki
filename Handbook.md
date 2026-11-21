@@ -6,6 +6,8 @@
 
 There is also a [German version of this handbook](Handbuch).
 
+**New to computers?** Words such as file, folder, download and double-click are explained at the end of [Words in the app, explained](en-20-words#computer-words-in-this-handbook).
+
 ## Contents
 
 **Getting started**

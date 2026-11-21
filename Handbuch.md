@@ -6,6 +6,8 @@
 
 Dieses Handbuch gibt es auch [auf Englisch](Handbook).
 
+**Neu am Computer?** Wörter wie Datei, Ordner, Herunterladen und Doppelklick stehen am Ende von [Wörter in der App, erklärt](de-20-woerter#computerwörter-in-diesem-handbuch).
+
 ## Inhalt
 
 **Ankommen**
